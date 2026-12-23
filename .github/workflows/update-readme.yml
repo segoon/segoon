@@ -1,0 +1,36 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/update-readme.py
+      - .github/workflows/update-readme.yml
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: update-readme
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate repository lists
+        run: python3 scripts/update-readme.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/update-readme
+          add-paths: README.md
+          commit-message: Update README repository lists
+          title: Update README repository lists
+          body: Refresh the repository links and descriptions based on GitHub topics.
+          delete-branch: true
