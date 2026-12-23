@@ -11,3 +11,7 @@
 <!-- topic: cpp -->
 - [iron-query](https://github.com/segoon/iron-query) — experimental SQL query builder for C++
 <!-- /topic -->
+
+### All my repositories
+
+[segoon (not archived, no forks)](https://github.com/segoon?tab=repositories&q=&type=source&language=&sort=)
