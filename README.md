@@ -1,7 +1,11 @@
 ### Neovim plugins
 
 <!-- topic: neovim-plugin -->
+- [arc-locator.nvim](https://github.com/segoon/arc-locator.nvim) — nvim plugin for opening file in arcadia by path relative to arc root
+- [arc-plug.nvim](https://github.com/segoon/arc-plug.nvim)
+- [arcadia-lspconfig.nvim](https://github.com/segoon/arcadia-lspconfig.nvim) — Arcadia-aware Neovim LSP configuration
 - [gf.nvim](https://github.com/segoon/gf.nvim)
+- [goto-arcanum.nvim](https://github.com/segoon/goto-arcanum.nvim) — nvim plugin to open currently edited file in arcanum in web browser
 - [parley.nvim](https://github.com/segoon/parley.nvim) — neovim plugin to work with PR comments/issues
 - [yaml-schema-selector.nvim](https://github.com/segoon/yaml-schema-selector.nvim)
 <!-- /topic -->
@@ -17,6 +21,7 @@
 ### C++ stuff
 
 <!-- topic: cpp -->
+- [cmake2doc](https://github.com/segoon/cmake2doc) — Documentation generator for cmake projects
 - [iron-query](https://github.com/segoon/iron-query) — experimental SQL query builder for C++
 <!-- /topic -->
 
