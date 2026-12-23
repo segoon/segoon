@@ -6,8 +6,24 @@
 - [yaml-schema-selector.nvim](https://github.com/segoon/yaml-schema-selector.nvim)
 <!-- /topic -->
 
+### Tools
+
+- [lsp-cli](https://github.com/segoon/lsp-cli) — console client for any LSP server
+- [lsp-cli-data](https://github.com/segoon/lsp-cli-data) — lsp-cli data files
+- [valuum](https://github.com/segoon/vallum) - Architecture boundary linter
+- [netem-exec](https://github.com/segoon/netem-exec) - command runner under tc-netem
+- [access-top](https://github.com/segoon/access-top) - a tool for nginx/apache access.log monitoring in realtime
+
 ### C++ stuff
 
 <!-- topic: cpp -->
 - [iron-query](https://github.com/segoon/iron-query) — experimental SQL query builder for C++
 <!-- /topic -->
+
+### Python stuff
+
+- [flake8-import-type](https://github.com/segoon/flake8-import-type) — Flake8 plugin that encourages importing modules instead of importing the types and functions used from them
+
+### All my repositories
+
+[segoon (not archived, no forks)](https://github.com/segoon?tab=repositories&q=&type=source&language=&sort=)
